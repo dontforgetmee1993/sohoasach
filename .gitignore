@@ -1,0 +1,5 @@
+# Ignore large PDF files
+*.pdf
+
+# Temp files
+temp_*.txt
